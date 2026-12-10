@@ -87,11 +87,18 @@ plugins:
       "nomad_perotf.parsers:perotf_experiment_parser",
       "nomad_perotf.apps:perotf_voila_app",
       "nomad_perotf.apps:solar_cell_overview_entry_point",
+      "nomad_perotf.dashboards:perotf_analysis_tools",
       "apps/1_all/1_entries",
       "kit_eln",
       "perovskite_solar_cell_database.apps:solar_cells",
       ]
     options:
+      # Launcher in the Dashboards menu: opens the App Dashboard of the Voila-Apps-V2 repo
+      # in the user's own `voila` NORTH tool. The folder after `uploads/` is the ID of the
+      # shared upload that holds the repo (owned by perotf_admin).
+      "nomad_perotf.dashboards:perotf_analysis_tools":
+        notebook_path: "uploads/TOB7G8MhTnu59C9v2HCAVg/Voila-Apps-V2/apps/App_dashboard/app_dashboard.ipynb"
+        north_path: "/backend/north"
       kit_eln:
         entry_point_type: app
         app:
