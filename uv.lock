@@ -4789,7 +4789,7 @@ wheels = [
 [[package]]
 name = "nomad-perotf"
 version = "1.0.0"
-source = { git = "https://github.com/NicoloChino/nomad-perotf.git?rev=dashboard-launcher#3495e7a5d362653fb568debb931771dc4247cb19" }
+source = { git = "https://github.com/NicoloChino/nomad-perotf.git?rev=dashboard-launcher#9bc090183b83e28f125be694a50ed0dc28cc1a56" }
 dependencies = [
     { name = "nomad-baseclasses" },
     { name = "nomad-lab" },
